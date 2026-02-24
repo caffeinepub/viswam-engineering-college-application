@@ -1,0 +1,172 @@
+{
+  "kind": "build_request",
+  "title": "Build Viswam Engineering College website with navigation and information pages",
+  "projectName": "Viswam College Portal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a home page displaying 'Viswam Engineering College' as the college name prominently at the top",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Name of the college as viswam engineering college"
+        ]
+      },
+      "acceptanceCriteria": [
+        "College name 'Viswam Engineering College' is displayed prominently on the home page",
+        "Name is visible and properly styled at the top of the page"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a dashboard component in the middle of the home page with three navigation cards: About, Courses, and Fee Structure",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "On the middle of the page create an dashboard like having 3 objects they are about, courses, fee structure"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dashboard is positioned in the center of the home page",
+        "Three cards are displayed: About, Courses, and Fee Structure",
+        "Cards are clickable and visually distinct"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement client-side routing to navigate between Home, About, Courses, and Fee Structure pages when dashboard cards are clicked",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "after clicking on the about, courses, fee structure you need to navigate to another pages"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking About card navigates to About page",
+        "Clicking Courses card navigates to Courses page",
+        "Clicking Fee Structure card navigates to Fee Structure page",
+        "Navigation works without full page reloads"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an About page that displays basic information about Viswam Engineering College including its history, mission, and facilities",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "In about page display some basic info about viswam engineering college"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page is accessible via navigation",
+        "Page displays comprehensive information about Viswam Engineering College",
+        "Content includes history, mission, vision, and campus facilities"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Courses page listing available programs including CSE (Computer Science Engineering), AIDS (Artificial Intelligence and Data Science), and other engineering courses",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "In courses page add the courses like cse, aids etc"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Courses page is accessible via navigation",
+        "CSE course is listed with description",
+        "AIDS course is listed with description",
+        "Additional engineering courses are included (ECE, EEE, Mechanical, Civil)",
+        "Each course displays name and brief description"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Fee Structure page displaying tuition fees, semester fees, and other charges organized by program or year",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "in fee structure page add some fees structure"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Fee Structure page is accessible via navigation",
+        "Fee information is displayed in a clear table or structured format",
+        "Includes tuition fees, semester fees, and other applicable charges",
+        "Fees are organized by program or academic year"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply a cohesive visual design theme across all pages with a professional academic aesthetic suitable for an engineering college, using warm earth tones or modern gradients, clean typography, and consistent spacing",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages share consistent color scheme and typography",
+        "Design conveys professionalism and academic credibility",
+        "Layout is clean and easy to navigate",
+        "Visual hierarchy guides users naturally through content"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Display the generated Viswam Engineering College background image as the hero background on the home page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add the background of viswam in the main page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated background image is displayed on the home page",
+        "Image is loaded from frontend/public/assets/generated/",
+        "Background enhances visual appeal without compromising text readability",
+        "Image scales appropriately for different screen sizes"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use React Router or similar for client-side navigation",
+    "All content must be frontend-only; no backend data storage required",
+    "Maintain responsive design for mobile and desktop views"
+  ],
+  "nonGoals": [
+    "User authentication or login system",
+    "Backend data management or database integration",
+    "Application submission forms or user registration",
+    "Real-time data updates",
+    "Admin panel for content management"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Modern engineering college campus background with buildings, green spaces, and clear sky in warm professional tones (viswam-background.dim_1920x1080.png)"
+    ],
+    "edits": []
+  }
+}

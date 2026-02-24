@@ -1,0 +1,154 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-home-page-displaying-viswam-engineering-college-as-the-college-name-prominently-at-the-top",
+      "featureTitle": "Create a home page displaying 'Viswam Engineering College' as the college name prominently at the top",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-dashboard-component-in-the-middle-of-the-home-page-with-three-navigation-cards-about-courses-and-fee-structure",
+      "featureTitle": "Create a dashboard component in the middle of the home page with three navigation cards: About, Courses, and Fee Structure",
+      "files": [
+        "frontend/src/components/DashboardCard.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-client-side-routing-to-navigate-between-home-about-courses-and-fee-structure-pages-when-dashboard-cards-are-clicked",
+      "featureTitle": "Implement client-side routing to navigate between Home, About, Courses, and Fee Structure pages when dashboard cards are clicked",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/DashboardCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-about-page-that-displays-basic-information-about-viswam-engineering-college-including-its-history-mission-and-facilities",
+      "featureTitle": "Create an About page that displays basic information about Viswam Engineering College including its history, mission, and facilities",
+      "files": [
+        "frontend/src/pages/About.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-courses-page-listing-available-programs-including-cse-computer-science-engineering-aids-artificial-intelligence-and-data-science-and-other-engineering-courses",
+      "featureTitle": "Create a Courses page listing available programs including CSE (Computer Science Engineering), AIDS (Artificial Intelligence and Data Science), and other engineering courses",
+      "files": [
+        "frontend/src/pages/Courses.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-fee-structure-page-displaying-tuition-fees-semester-fees-and-other-charges-organized-by-program-or-year",
+      "featureTitle": "Create a Fee Structure page displaying tuition fees, semester fees, and other charges organized by program or year",
+      "files": [
+        "frontend/src/pages/FeeStructure.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-visual-design-theme-across-all-pages-with-a-professional-academic-aesthetic-suitable-for-an-engineering-college-using-warm-earth-tones-or-modern-gradients-clean-typography-and-consistent-spacing",
+      "featureTitle": "Apply a cohesive visual design theme across all pages with a professional academic aesthetic suitable for an engineering college, using warm earth tones or modern gradients, clean typography, and consistent spacing",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-the-generated-viswam-engineering-college-background-image-as-the-hero-background-on-the-home-page",
+      "featureTitle": "Display the generated Viswam Engineering College background image as the hero background on the home page",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

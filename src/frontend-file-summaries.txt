@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for Home, About, Courses, and Fee Structure pages, all wrapped in a Layout component.",
+  "frontend/src/components/Layout.tsx": "Shared layout component with header navigation, footer with attribution, and Outlet for page content, providing consistent structure across all pages.",
+  "frontend/src/components/DashboardCard.tsx": "Reusable card component for the home page dashboard with icon, title, description, gradient background, and hover effects for navigation.",
+  "frontend/src/pages/Home.tsx": "Home page featuring the college name, hero section with background image, three dashboard navigation cards, and statistics section.",
+  "frontend/src/pages/About.tsx": "About page displaying Viswam Engineering College's history, mission, vision, and comprehensive campus facilities information.",
+  "frontend/src/pages/Courses.tsx": "Courses page listing six engineering programs (CSE, AI&DS, ECE, EEE, Mechanical, Civil) with descriptions, duration, and seat information.",
+  "frontend/src/pages/FeeStructure.tsx": "Fee structure page showing detailed fee breakdown for each program, additional costs, and scholarship information in a clear tabular format.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining an academic blue and gold theme for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom academic color palette, typography, border radius, and shadow utilities.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as no backend queries are needed for this static content application."
+}

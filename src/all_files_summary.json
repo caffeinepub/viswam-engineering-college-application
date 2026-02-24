@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no functionality, serving as a placeholder backend for the ICP application.",
+  "feature_evidence.json": "Feature evidence report documenting six implemented features for the Viswam Engineering College website, including home page, dashboard navigation, routing, and content pages for About, Courses, and Fee Structure.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing the application structure, components, pages, and styling configuration.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color system defining light and dark theme variables for an academic blue and gold color palette.",
+  "frontend/index.html": "HTML entry point for the React application with root div and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "Main application component configuring TanStack Router with routes for Home, About, Courses, and Fee Structure pages, all wrapped in a Layout component.",
+  "frontend/src/components/DashboardCard.tsx": "Reusable interactive card component with icon, title, description, gradient background, and hover animations for dashboard navigation.",
+  "frontend/src/components/Layout.tsx": "Shared layout component providing header with navigation links, main content outlet, and footer with college information and attribution across all pages.",
+  "frontend/src/hooks/useActor.ts": "React hook managing ICP backend actor creation with authentication support, handling both anonymous and authenticated identities with query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hook providing Internet Identity authentication functionality with login, logout, and identity state management for ICP applications.",
+  "frontend/src/hooks/useQueries.ts": "Intentionally empty file as the application uses static content with no backend queries required.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining an academic blue and gold color theme for both light and dark modes, including colors for UI components, charts, and sidebar elements.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app with QueryClient for data fetching and InternetIdentityProvider for authentication context.",
+  "frontend/src/pages/About.tsx": "About page component displaying Viswam Engineering College's history (established 1999), mission, vision, and core values with icon-decorated sections and gradient styling.",
+  "frontend/src/pages/Courses.tsx": "Courses page component showcasing six engineering programs (CSE, AI&DS, ECE, EEE, MECH, CIVIL) with details on duration, seats, and descriptions in a responsive grid layout.",
+  "frontend/src/pages/FeeStructure.tsx": "Fee structure page displaying detailed cost breakdowns for each engineering program, including tuition, lab, library, and development fees formatted in Indian Rupees.",
+  "frontend/src/pages/Home.tsx": "Homepage component featuring a hero section with background image, three navigation cards (About, Courses, Fee Structure), and statistics section showing years of excellence, enrollment, and placement rate.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom colors using OKLCH color space, typography plugin, container queries, animations, and custom font families.",
+  "project_state.json": "Project state tracking file for a college application website (Viswam Engineering College) with multi-page navigation including home, about, courses, and fee structure pages. Contains 8 completed features with professional academic design theme and background image requirements."
+}
